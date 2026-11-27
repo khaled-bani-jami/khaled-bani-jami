@@ -1,4 +1,5 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Khaled&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Data%20%26%20BI%20Developer%20%E2%86%92%20AI%20Engineer&descSize=20&descAlignY=60" width="100%" alt="header" />
+<h1 align="center">Hi, I'm Khaled 👋</h1>
+<h3 align="center">Data &amp; BI Developer → AI Engineer</h3>
 
 <p align="center">
   <b>4 years turning messy business data into reliable pipelines and executive dashboards.</b><br>
@@ -56,5 +57,3 @@ Timeouts and error handling, step-by-step logging, command-line arguments and un
 ---
 
 <p align="center"><i>Production data work is done under employer confidentiality, so the public repos here are built on public data.</i></p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=90&section=footer" width="100%" alt="footer" />
