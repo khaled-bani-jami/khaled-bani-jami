@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/khaled-bani-jami/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/Khaled-Al-aqrabawe/python-etl-portfolio"><img src="https://img.shields.io/badge/Featured%20project-python--etl--portfolio-181717?style=for-the-badge&logo=github" alt="Project"/></a>
+  <a href="https://github.com/khaled-bani-jami/python-etl-portfolio"><img src="https://img.shields.io/badge/Featured%20project-python--etl--portfolio-181717?style=for-the-badge&logo=github" alt="Project"/></a>
 </p>
 
 ---
@@ -37,7 +37,7 @@
 
 ### 🚀 Featured project
 
-**[python-etl-portfolio](https://github.com/Khaled-Al-aqrabawe/python-etl-portfolio)**: a tested ETL pipeline
+**[python-etl-portfolio](https://github.com/khaled-bani-jami/python-etl-portfolio)**: a tested ETL pipeline
 
 ```
 Public API  ──►  pandas (clean + transform)  ──►  SQLite
