@@ -21,7 +21,7 @@
 | **Data engineering** | Python · pandas · SQL (SQL Server, MySQL) · ETL pipelines · scheduling |
 | **BI and reporting** | Power BI (PL-300 certified) · KPI systems · executive dashboards |
 | **Automation** | Power Automate · Copilot Studio · REST APIs |
-| **Quality** | pytest · logging · Git |
+| **Tooling** | Git · logging · command-line scripts |
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
@@ -29,7 +29,6 @@
   <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
   <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
 </p>
 
@@ -37,13 +36,13 @@
 
 ### 🚀 Featured project
 
-**[python-etl-portfolio](https://github.com/khaled-bani-jami/python-etl-portfolio)**: a tested ETL pipeline
+**[python-etl-portfolio](https://github.com/khaled-bani-jami/python-etl-portfolio)**: an ETL pipeline
 
 ```
 Public API  ──►  pandas (clean + transform)  ──►  SQLite
    Extract            Transform                     Load
 ```
-Timeouts and error handling, step-by-step logging, command-line arguments and unit tests.
+Timeouts and error handling, step-by-step logging and command-line arguments.
 
 ---
 
